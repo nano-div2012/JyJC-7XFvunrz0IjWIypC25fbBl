@@ -1,6 +1,14 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
-  "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "appName": "TamCode",
+  "packageName": "com.web2apk.tamcode",
+  "orientation": "portrait",
+  "permissions": [
+    "notification",
+    "audio",
+    "location",
+    "file_manager",
+    "vibrate",
+    "wifi_state",
+    "wake_lock"
+  ]
 }
